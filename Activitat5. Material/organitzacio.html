@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Akatsuki - Compte bancari</title>
+    <link rel="icon" type="image/png" href="img/Logo/LogoAkatsuki.png">
+
+    <meta name="description" content="Formulari d'accés al compte bancari de l'organització Akatsuki.">
+    <meta name="author" content="El teu nom">
+    <meta name="keywords" content="Akatsuki, accés, contrasenya, registre">
+
+    <link rel="stylesheet" href="css/estils.css">
+    <script src="components/javascript.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Accés al compte bancari d'Akatsuki</h1>
+        <p>Zona restringida de l'organització</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inici</a></li>
+            <li><a href="membres.html">Membres</a></li>
+            <li><a href="organitzacio.html">Accés</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section class="formulari">
+
+            <h2>Sol·licitud d'ingrés al compte</h2>
+
+            <p>
+                Vols ingressar capital al compte il·legal de l'organització Akatsuki? 
+                Que clarament estan fent frau fiscal.
+            </p>
+
+            <form onsubmit="comprovarContrasenya(event)">
+
+                <label for="password1">
+                    Introdueix la contrasenya:
+                </label>
+
+                <input type="password" id="password1" required>
+
+                <label for="password2">
+                    Repeteix la contrasenya:
+                </label>
+
+                <input type="password" id="password2" required>
+
+                <button type="submit">Canviar contrasenya</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Akatsuki - Fet per Joan Juan</p>
+    </footer>
+
+</body>
+</html>

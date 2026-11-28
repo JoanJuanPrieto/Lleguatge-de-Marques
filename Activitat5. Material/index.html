@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Akatsuki - Inici</title>
+    <link rel="icon" type="image/png" href="img/Logo/LogoAkatsuki.png">
+
+    <meta name="description" content="Pàgina informativa sobre l'organització Akatsuki de Naruto.">
+    <meta name="author" content="Joan Juan">
+    <meta name="keywords" content="Akatsuki, Naruto, ninjes, organització">
+
+    <link rel="stylesheet" href="css/estils.css">
+
+    <script>
+        function iniciarRellotge() {
+            const inici = Date.now();
+            const sortida = document.getElementById('rellotge');
+
+            function actualitzar() {
+                const segons = Math.floor((Date.now() - inici) / 1000);
+                const h = String(Math.floor(segons / 3600)).padStart(2, '0');
+                const m = String(Math.floor((segons % 3600) / 60)).padStart(2, '0');
+                const s = String(segons % 60).padStart(2, '0');
+
+                sortida.textContent = 'Temps en aquesta pàgina: ' + h + ':' + m + ':' + s;
+            }
+
+            actualitzar();
+            setInterval(actualitzar, 1000);
+        }
+
+        window.addEventListener('DOMContentLoaded', iniciarRellotge);
+    </script>
+
+    <script src="components/javascript.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>AKATSUKI</h1>
+        <p>L'organització criminal de Naruto</p>
+
+        <div id="rellotge">Temps en aquesta pàgina: 00:00:00</div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inici</a></li>
+            <li><a href="membres.html">Membres</a></li>
+            <li><a href="organitzacio.html">Accés</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section class="presentacio">
+            <h2>Benvinguts a Akatsuki!</h2>
+
+            <p>
+                Akatsuki és una organització de ninjes renegats
+                de l'univers de Naruto. Està formada per diferents
+                membres que destaquen per les seves habilitats
+                i el seu gran poder.
+            </p>
+        </section>
+        <img class="imatge-seccio" src="img/Imatges/Akatsuki_1.png" alt="Organització Akatsuki">
+
+        <section class="informacio"
+            onmouseover="mostrarInfo()"
+            onmouseout="amagarInfo()">
+
+            <h2>Història i objectius</h2>
+
+            <p>
+                Akatsuki va ser creada inicialment amb la intenció
+                d'aconseguir la pau al món ninja. A causa de les desgràcies
+                que van patir, els seus objectius es van tornar molt més foscos.
+                Sota el lideratge de Pain, Akatsuki va començar
+                a buscar unes poderoses bèsties per aconseguir
+                els seus propòsits.
+            </p>
+
+            <p id="extra">
+                Akatsuki va ser fundada durant la Tercera Guerra Mundial Ninja per tres orfes del país de la pluja:
+                Yahiko, Nagato i Konan. El seu objectiu original era totalment pacífic, ja que buscaven acabar amb les guerres
+                i portar la pau al món a través del diàleg i sense violència. No obstant això, tot va canviar tràgicament.
+                El líder del seu poble, veient el creixement d'Akatsuki com una amenaça al seu poder, els va parar una trampa.
+                En aquesta emboscada, Yahiko va morir sacrificant-se per salvar la Konan. Aquest fet va destrossar a Nagato,
+                que va perdre l'esperança en la pau. A partir d'aquell moment, Nagato va assumir el control sota la identitat
+                de Pain i va transformar Akatsuki en una organització terrorista. Amb el nou objectiu d'instaurar un «nou ordre
+                mundial» mitjançant la por i el dolor, van començar a reclutar criminals d'elit i capturar unes poderoses bèsties
+                per crear una arma definitiva.
+            </p>
+        </section>
+
+        <img class="imatge-seccio" src="img/Imatges/Akatsuki_2.png" alt="Organització Akatsuki">
+
+        <section class="presentacio">
+
+            <h2>Característiques</h2>
+
+            <p>
+                Els membres d'Akatsuki es reconeixen fàcilment per l'estètica que porten.
+                Duen capes negres amb núvols rojos, anells particulars, les ungles pintades
+                i les bandes ninja ratllades per marcar que han deixat la seva aldea.
+            </p>
+
+            <h2>Crims d'Akatsuki</h2>
+
+            <p>
+                Terrorisme internacional, genocidi, crims de guerra, crims contra la humanitat, assassinat en massa, magnificidi, assassinat en sèrie,
+                assassinat ritual, segrest, detenció il·legal, tràfic d'éssers humans, cop d'estat, sedició, alta traïció, deserció, espionatge,
+                experimentació humana il·legal, tortura, tractes inhumans, profanació de cadàvers, tràfic il·legal d'òrgans, mercenarisme, tràfic d'armes,
+                contraban, destrucció massiva de propietat, extorsió, finançament il·legal, robatori de secrets d'Estat, robatori de tècniques prohibides,
+                esclavitud mental, manipulació política, associació il·lícita, crim organitzat.
+            </p>
+
+        </section>
+
+        <img class="imatge-seccio" src="img/Imatges/Akatsuki_3.png" alt="Organització Akatsuki">
+
+        <section class="presentacio">
+
+            <h2>Economia d'Akatsuki</h2>
+
+            <p>
+                L'economia d'Akatsuki és un autèntic <strong>forat negre financer</strong> on tots els ingressos obtinguts al mercat negre com caçant recompenses,
+                acceptant suborns de clans, malversant fons públics o apostant a la baixa contra les seves pròpies accions a la borsa
+                s'evaporen en capritxos absurdament cars. Si haguessin de presentar un balanç comptable davant d'Hisenda, els números vermells de la banda es justificarien amb aquestes partides pressupostàries:
+            </p>
+
+            <p>
+                Mantenir la imatge corporativa de l'organització costa una fortuna en laca d'ungles per a tots els membres i capes negres amb núvols vermells
+                fetes per encàrrec que sempre acaben estripades a les batalles. Cada membre porta un anell únic gravat que, en cas de pèrdua o destrucció (com li passa a en Deidara quan va perdre els braços), obliga a pagar artesans
+                clandestins per refer-los.
+            </p>
+
+            <p>
+                <strong>Konan:</strong> Ha deixat els comptes tremolant comprant <strong>600.000 MILLIONS de papers bomba</strong> d'una tacada sense cap justificació clara,
+                per fer una trampa d'un sol ús contra un dels propis membres de l'organització que equivaldria al PIB d'un país sencer.
+            </p>
+
+            <p>
+                <strong>Deidara:</strong> Es gasta fortunes en materials explosius especials per fer escultures d'art contemporani amb C4 que duren tres segons abans d'explotar.
+                Tot i que ven peces al mercat negre, exigeix un reabastiment constant després de cada missió i la seva assegurança de vida no cobreix l'autodestrucció.
+            </p>
+
+            <p>
+                <strong>Zetsu:</strong> Exigeix fertilitzant orgànic d'alta gamma i un hivernacle climatitzat especial per mantenir el seu cutis en perfecte estat.
+            </p>
+
+            <p>
+                <strong>Hidan:</strong> L'han decapitat quatre vegades en un sol mes i l'assegurança mèdica amenaça de treure-li la cobertura o fer-los fora a tots.
+            </p>
+
+            <p>
+                <strong>Kisame:</strong> Necessita un aquari d'aigua salada fet a mida amb filtració les 24 hores com a "necessitat mèdica", a més d'una dieta a base de marisc
+                fresc i peix de primera qualitat per alimentar-lo a ell i als seus taurons, i les factures constants en pastisseries tradicionals prenent te verd amb l'Itachi.
+            </p>
+
+            <p>
+                <strong>Itachi:</strong> Gasta una fortuna en gotes per als ulls de luxe importats de la Vila de la Cascada perquè s'està quedant cec.
+            </p>
+
+            <p>
+                <strong>Sasori:</strong> En Sasori inverteix milions en fustes exòtiques, verins rars i peces de marioneta per mantenir el seu cos artificial
+                (que l'asseguradora considera "inventari danyat").
+            </p>
+
+            <p>
+                <strong>Kakuzu:</strong> En Kakuzu necessita fils quirúrgics especials i operacions constants per cosir-se les extremitats que li arrenquen, a més de
+                mantenir cinc cors funcionant.
+            </p>
+
+            <p>
+                <strong>Logística immobiliària i despeses misterioses:</strong> Llogar amagatalls secrets en coves remotes i instal·lar roques gegants amb segells d'invocació
+                per tancar les entrades costa una fortuna. A més, cada trimestre desapareix una suma gegant del pressupost que en Kakuzu no aconsegueix rastrejar.
+            </p>
+
+        </section>
+
+        <img class="imatge-seccio" src="img/Imatges/Akatsuki_4.png" alt="Organització Akatsuki">
+
+    </main>
+
+    <footer>
+        <p>Akatsuki - Fet per Joan Juan</p>
+    </footer>
+
+</body>
+</html>

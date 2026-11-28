@@ -1,0 +1,270 @@
+/* ESTILS GENERALS */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #222222;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    margin: 0;
+}
+
+/* CAPÇALERA */
+
+header {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    color: #a51d2d;
+    margin-bottom: 5px;
+}
+
+/* RELLOTGE */
+
+#rellotge {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* MENÚ */
+
+nav {
+    background-color: #a51d2d;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    padding: 0;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    transition: background-color 0.3s;
+}
+
+/* EFECTE EN PASSAR EL RATOLÍ */
+
+nav a:hover {
+    background-color: #8c1926;
+    text-decoration: none;
+    transition: 1s;
+
+}
+
+/* CONTINGUT */
+
+main {
+    width: 80%;
+    margin: 20px auto;
+}
+
+section h2 {
+    color: #a51d2d;
+}
+
+.presentacio {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+/* IMATGES DE LA PÀGINA */
+
+img.imatge-seccio {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 25px auto;
+
+    border: 3px solid #a51d2d;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+/* SECCIÓ INTERACTIVA */
+
+.informacio {
+    background-color: #eaeaea;
+    border-left: 5px solid #a51d2d;
+    transition: 1s;
+    border-radius: 8px;
+    padding: 8px;
+
+}
+
+#extra {
+    display: none;
+}
+
+/* GALERIA */
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.galeria img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    cursor: pointer;
+    padding: 3px;
+    background-color: transparent;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    transition: background-color 1s ease, border-color 1s ease;
+}
+
+.galeria img:hover {
+    background-color: #a51d2d;
+    border-color: #a51d2d;
+}
+
+/* PERSONATGES DESCRIPCIÓ */
+
+#descripcioPersonatge {
+    width: 90%;
+    margin: 20px auto;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: nowrap;
+}
+
+.galeria img {
+    width: 100%;
+    max-width: 300px;
+    min-width: 0;
+    aspect-ratio: 2 / 6;
+    height: auto;
+    object-fit: cover;
+    cursor: pointer;
+    border: 2px solid #a51d2d;
+    border-radius: 10px;
+    flex: 1 1 0;
+}
+
+
+.galeria img:hover {
+    transform: scale(1);
+}
+
+.fitxa-personatge {
+    text-align: center;
+    margin: 30px auto;
+    padding: 25px;
+    color: white;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #222222;
+    border-radius: 15px;
+}
+
+/* Imatge del personatge seleccionat */
+#imatgeSeleccionada {
+    display: block;
+    width: 300px;
+    height: 450px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+.fitxa-personatge h2 {
+    color: #a51d2d;
+}
+
+/* Frase mítica */
+.frase-mitica {
+    width: 90%;
+    margin: 25px auto 30px;
+    padding: 15px;
+    box-sizing: border-box;
+    background-color: #eaeaea;
+    color: black;
+    border-left: 5px solid #a51d2d;
+    border-radius: 8px;
+    font-style: italic;
+}
+
+/* GIF del personatge */
+.gif-personatge {
+    display: block;
+    width: 90%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+    border: 3px solid #a51d2d;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 30px auto 5px;
+}
+
+/* FORMULARI */
+
+.formulari {
+    max-width: 450px;
+    margin: 40px auto;
+    background-color: #eaeaea;
+    padding: 25px;
+}
+
+.formulari label {
+    display: block;
+    margin-top: 15px;
+}
+
+.formulari input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #a51d2d;
+}
+
+.formulari button {
+    background-color: #a51d2d;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.formulari button:hover {
+    background-color: #8c1926;
+}
+
+/* PEU DE PAGINA */
+
+footer {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
+}

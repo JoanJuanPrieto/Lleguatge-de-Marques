@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Akatsuki - Membres</title>
+    <link rel="icon" type="image/png" href="img/Logo/LogoAkatsuki.png">
+
+    <meta name="description" content="Informació sobre els membres d'Akatsuki.">
+    <meta name="author" content="El teu nom">
+    <meta name="keywords" content="Akatsuki, Itachi, Pain, Kisame, Deidara, Sasori, Tobi">
+
+    <link rel="stylesheet" href="css/estils.css">
+    <script src="components/javascript.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Els membres d'Akatsuki</h1>
+        <p>Uns dels integrants de l'organització</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inici</a></li>
+            <li><a href="membres.html">Membres</a></li>
+            <li><a href="organitzacio.html">Accés</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section>
+
+            <h2>Galeria de membres</h2>
+
+            <p>
+                Selecciona una de les imatges per veure informació
+                sobre algun dels membres.
+            </p>
+
+            <div class="galeria">
+
+                <img src="img/Membres_png/Itachi.png" alt="Itachi Uchiha" onclick="canviarImatge(this)">
+
+                <img src="img/Membres_png/Pain.png" alt="Pain" onclick="canviarImatge(this)">
+
+                <img src="img/Membres_png/Kisame.png" alt="Kisame Hoshigaki" onclick="canviarImatge(this)">
+
+                <img src="img/Membres_png/Deidara.png" alt="Deidara" onclick="canviarImatge(this)">
+
+                <img src="img/Membres_png/Sasori.png" alt="Sasori" onclick="canviarImatge(this)">
+
+                <img src="img/Membres_png/Tobi.png" alt="Tobi" onclick="canviarImatge(this)">
+
+                <img src="img/Membres_png/Konan.png" alt="Konan" onclick="canviarImatge(this)">
+
+                <img src="img/Membres_png/Hidan.png" alt="Hidan" onclick="canviarImatge(this)">
+
+                <img src="img/Membres_png/Kakuzu.png" alt="Kakuzu" onclick="canviarImatge(this)">
+
+                <img src="img/Membres_png/Zetsu.png" alt="Zetsu" onclick="canviarImatge(this)">
+
+            </div>
+
+            <div class="fitxa-personatge">
+
+                <img id="imatgeSeleccionada"
+                     src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="
+                     alt=""
+                     style="display: none;">
+
+                <h2 id="nomPersonatge">Selecciona un membre</h2>
+
+                <p id="descripcioPersonatge">
+                    Aquí apareixerà la descripció del personatge seleccionat.
+                </p>
+
+                <div class="frase-mitica">
+
+                    <h3>Frase mítica</h3>
+
+                    <p id="frasePersonatge">
+                        Aquí apareixerà una frase mítica del personatge.
+                    </p>
+
+                </div>
+
+                <img id="gifPersonatge"
+                     class="gif-personatge"
+                     src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="
+                     alt=""
+                     style="display: none;">
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Akatsuki - Fet per Joan Juan</p>
+    </footer>
+
+</body>
+
+</html>
