@@ -21,3 +21,7 @@ HOTEL DEL TERROR: https://joanjuanprieto.github.io/Lleguatge-de-Marques/Activita
 ---
 ### Activitat5:
 Akatsuki: https://joanjuanprieto.github.io/Lleguatge-de-Marques/Activitat5.%20Material/index.html
+
+---
+### Activitat6:
+Formulari: https://joanjuanprieto.github.io/Lleguatge-de-Marques/Activitat6.%20Material/public/reserva.html
